@@ -1,0 +1,14 @@
+NO ./textures/north_1.xpm
+SO ./textures/south_1.xpm
+WE ./textures/west_1.xpm
+EA ./textures/east_1.xpm
+
+F 139,69,19
+C 70,130,180
+
+111111111
+1000N0001
+111110111
+1111001111111
+10000000000000000000000001
+1111111111111
